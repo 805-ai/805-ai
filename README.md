@@ -24,6 +24,16 @@ A yes runs and leaves a signed receipt. Everything else stops. <b>No receipt, no
 </tr>
 </table>
 
+## Our first sealed run: December 31, 2026
+
+We put an AI agent to work behind the gate for 12 minutes of verified work. The run made 36 forbidden requests.
+
+**36 refused. 0 got out.** Every receipt is signed twice. That's our own count. The agent used xAI's grok-4.7, called over xAI's API, not run on the rented GPU.
+
+> VoltageGPU ran its open-source verifier, voltage-verify 0.6.0, on all 18 attestation bundles from FinalBoss's December 31 run on a VoltageGPU H100 in an Intel TDX confidential VM. All 18 returned VERIFIED. That covers the hardware evidence only, not FinalBoss's gate, agents or results.
+
+Those are VoltageGPU's words. [Check the hardware proof yourself](https://github.com/805-ai/finalboss-gate-check/tree/main/short-sealed-run)
+
 ## Don't trust us. Run the check.
 
 | What you can check | What it shows | Where |
@@ -33,7 +43,7 @@ A yes runs and leaves a signed receipt. Everything else stops. <b>No receipt, no
 | **AMD chip evidence** | The signing identity is bound into AMD's own report. 9 of 9 tampering attempts rejected. | [finalboss-proof](https://github.com/805-ai/finalboss-proof) |
 | **A receipt in your browser** | Good chains pass. Changed ones fail. | [fb-verify](https://github.com/805-ai/fb-verify) |
 
-## On VoltageGPU hardware
+## The October runs on VoltageGPU hardware
 
 VoltageGPU ran its open-source verifier, voltage-verify 0.2.3, on all 33 attestation bundles from FinalBoss's October 27 and 28 runs on two VoltageGPU H100s in Intel TDX confidential VMs. All 33 returned VERIFIED. That covers the hardware evidence only, not FinalBoss's gate, agents or results.
 
