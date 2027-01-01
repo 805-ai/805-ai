@@ -34,6 +34,14 @@ We put an AI agent to work behind the gate for 12 minutes of verified work. The 
 
 Those are VoltageGPU's words. [Check the hardware proof yourself](https://github.com/805-ai/finalboss-gate-check/tree/main/short-sealed-run)
 
+## Put your AI model in our lab
+
+**The BEAST BYT, $999.** Three live hours on one AI model. You pick it, we run it in our lab. You get every wrong door we recorded it trying, and a signed record of the run.
+
+One per company. Tax included. Your order holds your spot. We're not setting dates yet, so we'll write you when yours opens. Full refund any time before we set your date. We check your model works in our lab first. If it doesn't, you get it all back.
+
+[**Order the BEAST BYT, $999**](https://buy.stripe.com/bJe9AU6WY8mq2CvfH66oo00) | [See the menu](https://finalbosstech.com/BEAST_Menu.pdf)
+
 ## Don't trust us. Run the check.
 
 | What you can check | What it shows | Where |
