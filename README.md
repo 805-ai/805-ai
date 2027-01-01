@@ -38,7 +38,9 @@ Those are VoltageGPU's words. [Check the hardware proof yourself](https://github
 
 **The BEAST BYT, $999.** Three live hours on one AI model. You pick it, we run it in our lab. You get every wrong door we recorded it trying, and a signed record of the run.
 
-One per company. Tax included. Your order holds your spot. We're not setting dates yet, so we'll write you when yours opens. Full refund any time before we set your date. We check your model works in our lab first. If it doesn't, you get it all back.
+One per company. Tax included. Your order holds your spot. We set dates once our own three-hour run seals, and we'll write you when yours opens. Full refund any time before we set your date. We check your model works in our lab first. If it doesn't, you get it all back.
+
+**If your run doesn't finish with a signed record that passes the checker, we run it again or refund you in full. You choose.**
 
 [**Order the BEAST BYT, $999**](https://buy.stripe.com/bJe9AU6WY8mq2CvfH66oo00) | [See the menu](https://finalbosstech.com/BEAST_Menu.pdf)
 
